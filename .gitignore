@@ -1,0 +1,13 @@
+# Fichiers locaux et temporaires
+.env
+.venv/
+venv/
+*.log
+*.tmp
+
+# Fichiers de l'éditeur
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
